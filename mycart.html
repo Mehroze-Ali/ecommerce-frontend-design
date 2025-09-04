@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>e-commerce | Product Details Page</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr"
+      crossorigin="anonymous"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css"
+      integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css"
+    />
+    <link rel="stylesheet" href="home.css" />
+    <link rel="stylesheet" href="mycart.css" />
+  </head>
+  <body>
+    <!-- nav-1 -->
+
+    <nav class="navbar navbar-expand-lg bg-body-tertiary">
+      <div class="container-fluid">
+        <!-- Brand on the left -->
+        <a class="navbar-brand fw-bold" href="#"
+          ><img src="assets/logo.png" alt="" />Brand</a
+        >
+
+        <!-- Search bar with category dropdown in the center -->
+
+        <!-- removed -->
+
+        <!-- Icons on the right -->
+        <div class="upperNav-icons d-flex">
+          <a href="#" class="nav-link mx-2" title="Profile">
+            <i class="bi bi-person fs-5"></i><br />
+            <p>Profile</p>
+          </a>
+          <a href="#" class="nav-link mx-2" title="Message">
+            <i class="bi bi-chat fs-5"></i><br />
+            <p>Message</p>
+          </a>
+          <a href="#" class="nav-link mx-2" title="Orders">
+            <i class="bi bi-bag fs-5"></i>
+            <p>Orders</p>
+          </a>
+          <a href="#" class="nav-link mx-2" title="My cart">
+            <i class="bi bi-cart fs-5"></i>
+            <p>My cart</p>
+          </a>
+        </div>
+      </div>
+    </nav>
+
+    <!-- nav ending -->
+
+    <section class="checkout-items-section">
+      <h1 class="cart-header">My cart (3)</h1>
+      <div class="cart-container">
+        <!-- Cart Items Section -->
+        <div class="cart-items">
+          <!-- Item 1 -->
+          <div class="cart-item">
+            <div
+              class="item-image"
+              style="background-image: url('assets/RI-1.png')"
+            ></div>
+            <div class="item-details">
+              <div class="item-title">
+                T-shirts with multiple colors, for men and lady
+              </div>
+              <div class="item-specs">
+                Size: medium, Color: blue, Material: Plastic
+              </div>
+              <div class="item-seller">Seller: Artel Market</div>
+              <div class="item-actions">
+                <button class="action-btn" style="color: #fa3434">
+                  Remove
+                </button>
+                <button class="action-btn">Save for later</button>
+              </div>
+            </div>
+            <div class="item-prices">
+              <div class="item-price">$78.99</div>
+              <div class="item-quantity">
+                Qty: 9 <i class="fa-solid fa-angle-down"></i>
+              </div>
+            </div>
+          </div>
+
+          <!-- Item 2 -->
+          <div class="cart-item">
+            <div
+              class="item-image"
+              style="background-image: url('assets/RI-5.png')"
+            ></div>
+            <div class="item-details">
+              <div class="item-title">
+                T-shirts with multiple colors, for men and lady
+              </div>
+              <div class="item-specs">
+                Size: medium, Color: blue, Material: Plastic
+              </div>
+              <div class="item-seller">Seller: Best factory LLC</div>
+              <div class="item-actions">
+                <button class="action-btn" style="color: #fa3434">
+                  Remove
+                </button>
+                <button class="action-btn">Save for later</button>
+              </div>
+            </div>
+            <div class="item-prices">
+              <div class="item-price">$39.00</div>
+              <div class="item-quantity">
+                Qty: 3 <i class="fa-solid fa-angle-down"></i>
+              </div>
+            </div>
+          </div>
+
+          <!-- Item 3 -->
+          <div class="cart-item">
+            <div
+              class="item-image"
+              style="background-image: url('assets/H&O-2.png')"
+            ></div>
+            <div class="item-details">
+              <div class="item-title">
+                T-shirts with multiple colors, for men and lady
+              </div>
+              <div class="item-specs">
+                Size: medium, Color: blue, Material: Plastic
+              </div>
+              <div class="item-seller">Seller: Artel Market</div>
+              <div class="item-actions">
+                <button class="action-btn" style="color: #fa3434">
+                  Remove
+                </button>
+                <button class="action-btn">Save for later</button>
+              </div>
+            </div>
+            <div class="item-prices">
+              <div class="item-price">$170.50</div>
+              <div class="item-quantity">
+                Qty: 1 <i class="fa-solid fa-angle-down"></i>
+              </div>
+            </div>
+          </div>
+
+          <div class="remove-all">
+            <a href="#" class="back-to-shop"
+              ><i class="fa-solid fa-arrow-left"></i> Back to shop</a
+            >
+            <button class="remove-all-btn">Remove all</button>
+          </div>
+        </div>
+
+        <!-- Order Summary Section -->
+        <div class="order-summary">
+          <div class="coupon-section">
+            <div class="coupon-title">Have a coupon?</div>
+            <div class="coupon-input">
+              <input type="text" placeholder="Add coupon" />
+              <button class="apply-btn">Apply</button>
+            </div>
+          </div>
+
+          <div class="pricing">
+            <div class="price-row">
+              <span class="price-label">Subtotal:</span>
+              <span>$1403.97</span>
+            </div>
+            <div class="price-row">
+              <span class="price-label">Discount:</span>
+              <span style="color: #fa3434;">- $60.00</span>
+            </div>
+            <div class="price-row">
+              <span class="price-label">Tax:</span>
+              <span style="color: #00B517;">+ $14.00</span>
+            </div>
+            <hr>
+            <div class="price-row" style="color: black; font-weight: 700;">
+              <span class="price-label">Total:</span>
+              <span style="font-size: 20px;">$1357.97</span>
+            </div>
+
+            <button class="checkout-btn">Checkout</button>
+            <div class="visa-pay">VISA Pay</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <div class="order-summary-checks">
+      <div class="benefit">
+        <div class="benefit-icon"><i class="fa-solid fa-lock"></i></div>
+        <div class="benefit-text">
+          <div>Secure payment</div>
+          <div>Have you ever finally just</div>
+        </div>
+      </div>
+
+      <div class="benefit">
+        <div class="benefit-icon"><i class="fa-solid fa-message"></i></div>
+        <div class="benefit-text">
+          <div>Customer support</div>
+          <div>Have you ever finally just</div>
+        </div>
+      </div>
+
+      <div class="benefit">
+        <div class="benefit-icon"><i class="fa-solid fa-truck"></i></div>
+        <div class="benefit-text">
+          <div>Free delivery</div>
+          <div>Have you ever finally just</div>
+        </div>
+      </div>
+    </div>
+
+
+
+    <!-- saved section -->
+
+    <section class="saved-section">
+        <h2 class="section-title">Saved for later</h2>
+        
+        <div class="saved-items">
+            <!-- Item 1 -->
+            <div class="saved-item">
+                <div class="item-image" style="background-image: url('assets/C&G-7.png');"></div>
+                <div class="item-price">$99.50</div>
+                <div class="item-name">GoPro HERO6 4K Action Camera - Black</div>
+                <button class="move-to-cart"><i class="fa-solid fa-cart-shopping"></i> Move to cart</button>
+            </div>
+            
+            <!-- Item 2 -->
+            <div class="saved-item">
+                <div class="item-image" style="background-image: url('assets/image 22.png');"></div>
+                <div class="item-price">$99.50</div>
+                <div class="item-name">GoPro HERO6 4K Action Camera - Black</div>
+                <button class="move-to-cart"><i class="fa-solid fa-cart-shopping"></i> Move to cart</button>
+            </div>
+            
+            <!-- Item 3 -->
+            <div class="saved-item">
+                <div class="item-image" style="background-image: url('assets/C&G-1.png');"></div>
+                <div class="item-price">$99.50</div>
+                <div class="item-name">GoPro HERO6 4K Action Camera - Black</div>
+                <button class="move-to-cart"><i class="fa-solid fa-cart-shopping"></i> Move to cart</button>
+            </div>
+            
+            <!-- Item 4 -->
+            <div class="saved-item">
+                <div class="item-image" style="background-image: url('assets/C&G-6.png');"></div>
+                <div class="item-price">$99.50</div>
+                <div class="item-name">GoPro HERO6 4K Action Camera - Black</div>
+                <button class="move-to-cart"><i class="fa-solid fa-cart-shopping"></i> Move to cart</button>
+            </div>
+        </div>
+    </section>
+
+    <div class="promo-banner">
+      <div class="promo-title">
+        Super discount on more than 100 USD
+        <p class="promo-text">Have you ever finally just write dummy info</p>
+      </div>
+      <div>
+        <a href="#" class="shop-now-btn">Shop now</a>
+      </div>
+    </div>
+
+    <!-- Footer starting -->
+    <footer class="site-footer" role="contentinfo">
+      <div class="wrap footer-top">
+        <div class="brand-col">
+          <div class="brand">
+            <div class="brand-icon"></div>
+            <span class="brand-name">Brand</span>
+          </div>
+
+          <p class="brand-desc">
+            Best information about the company goes here but now lorem ipsum is
+          </p>
+
+          <div class="socials" aria-label="Social links">
+            <a class="social" href="#" aria-label="Facebook">
+              <i class="fa-brands fa-facebook-f"></i>
+            </a>
+            <a class="social" href="#" aria-label="Twitter">
+              <i class="fa-brands fa-twitter"></i>
+            </a>
+            <a class="social" href="#" aria-label="LinkedIn">
+              <i class="fa-brands fa-linkedin-in"></i>
+            </a>
+            <a class="social" href="#" aria-label="Instagram">
+              <i class="fa-brands fa-instagram"></i>
+            </a>
+          </div>
+        </div>
+
+        <nav class="links-col" aria-label="Footer navigation">
+          <div class="col">
+            <h4>About</h4>
+            <ul>
+              <li><a href="#">About Us</a></li>
+              <li><a href="#">Find store</a></li>
+              <li><a href="#">Categories</a></li>
+              <li><a href="#">Blogs</a></li>
+            </ul>
+          </div>
+
+          <div class="col">
+            <h4>Partnership</h4>
+            <ul>
+              <li><a href="#">About Us</a></li>
+              <li><a href="#">Find store</a></li>
+              <li><a href="#">Categories</a></li>
+              <li><a href="#">Blogs</a></li>
+            </ul>
+          </div>
+
+          <div class="col">
+            <h4>Information</h4>
+            <ul>
+              <li><a href="#">Help Center</a></li>
+              <li><a href="#">Money Refund</a></li>
+              <li><a href="#">Shipping</a></li>
+              <li><a href="#">Contact us</a></li>
+            </ul>
+          </div>
+
+          <div class="col">
+            <h4>For users</h4>
+            <ul>
+              <li><a href="#">Login</a></li>
+              <li><a href="#">Register</a></li>
+              <li><a href="#">Settings</a></li>
+              <li><a href="#">My Orders</a></li>
+            </ul>
+          </div>
+        </nav>
+
+        <div class="apps-col" aria-hidden="false">
+          <h4>Get app</h4>
+          <div class="app-badges">
+            <a href="#" aria-label="Download on the App Store">
+              <div class="app-badge">
+                <i class="fa-brands fa-apple" style="font-size: 40px"></i>
+                <div class="badge-text">
+                  <p>
+                    Download on the <br />
+                    <span>App Store</span>
+                  </p>
+                </div>
+              </div>
+            </a>
+
+            <a href="#" aria-label="Get it on Google Play">
+              <div class="app-badge">
+                <i class="fa-brands fa-google-play" style="font-size: 35px"></i>
+                <div class="badge-text">
+                  <p>
+                    Get on <br />
+                    <span>Google Play</span>
+                  </p>
+                </div>
+              </div>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div class="wrap bottom-inner">
+          <div class="copyright">© 2023 Ecommerce.</div>
+
+          <div class="lang">
+            <button class="lang-btn" aria-haspopup="true" aria-expanded="false">
+              <div class="lang-btn-content">
+                <div
+                  class="lang-btn-icon"
+                  style="background-image: url('assets/US@2x.png')"
+                ></div>
+                <p>English</p>
+                <i class="fa-solid fa-angle-up"></i>
+              </div>
+            </button>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q"
+      crossorigin="anonymous"
+    ></script>
+  </body>
+</html>
