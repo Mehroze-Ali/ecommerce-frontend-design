@@ -1133,3 +1133,248 @@ body {
 
 
 
+  /* =======================
+   Mobile Responsiveness
+   ======================= */
+@media (max-width: 768px) {
+
+  /* navbar */
+  .container-fluid {
+    padding: 0 20px;
+  }
+
+  .navbar-brand {
+    font-size: 1.3rem;
+  }
+
+  .nav-search .input-group{
+    width: 300px;
+    height: 40px;
+    border: none;
+  }
+
+  .navbar-nav {
+    flex-direction: column;
+    gap: 5px;
+  }
+
+  .nav-search {
+    width: 100%;
+    margin-top: 10px;
+  }
+
+  .dropdown-toggle {
+    display: none;
+  }
+
+  .input-group .btn {
+    display: none;
+  }
+
+  .nav-link {
+    display: none;
+  }
+
+  .nav-lower {
+    display: none;
+  }
+
+  /* categories section */
+  .categories-container {
+    grid-template-columns: 1fr;
+    padding: 15px;
+  }
+
+  .category-list {
+    display: flex;
+    gap: 20px;
+    flex-direction: row;
+    overflow-x: auto;           /* enable horizontal scroll */
+    scroll-snap-type: x mandatory; /* smooth snapping (optional) */
+    padding-bottom: 10px;  
+  }
+
+  .category-item {
+    padding: 5px 7px;
+    width: 30vh;
+    display: flex;
+    align-items: center;
+    font-size: 12px;
+    color: #2563eb;
+    background-color: #e0e1e3;
+    border-radius: 20px;
+  }
+
+  .large-img {
+    width: 100%;
+    height: 220px;
+    padding: 20px;
+  }
+
+  .discounts-colmn {
+    display: none;
+  }
+
+  .discounts-colmn .card {
+    flex: 1;
+  }
+
+  /* deals and offers */
+  .deals-main {
+    flex-direction: column;
+    height: auto;
+    padding: 15px;
+  }
+
+  .deals-offers {
+    display: flex;
+    gap: 50px;
+  }
+
+  .deals-offers h2 {
+    font-size: 1rem;
+  }
+
+  .deals-offers .subtitle{
+    display: none;
+  }
+
+.catalog {
+  display: flex;              /* row layout */
+  gap: 15px;                  /* space between items */
+  overflow-x: auto;           /* enable horizontal scroll */
+  scroll-snap-type: x mandatory; /* smooth snapping (optional) */
+  padding-bottom: 10px;       /* avoid scrollbar overlap */
+}
+
+.catalog::-webkit-scrollbar {
+  height: 6px;                /* thin scrollbar */
+}
+
+.catalog::-webkit-scrollbar-thumb {
+  background: #ccc;
+  border-radius: 3px;
+}
+
+.catalog .card {
+  flex: 0 0 auto;             /* prevent shrinking, keep width */
+  width: 180px;               /* set a fixed card width */
+  scroll-snap-align: start;   /* align cards when scrolling */
+}
+
+  /* home & outdoors */
+  .H-O-container {
+    flex-direction: column;
+  }
+
+  .H-O-title-img {
+    display: none;
+  }
+
+
+    .H-O-cards {
+    display: flex;                 /* arrange in a row */
+    gap: 15px;                     /* spacing between cards */
+    overflow-x: auto;              /* enable horizontal scroll */
+    scroll-snap-type: x mandatory; /* smooth snapping */
+    padding-bottom: 10px;
+  }
+
+  .H-O-cards::-webkit-scrollbar {
+    height: 6px;
+  }
+
+  .H-O-cards::-webkit-scrollbar-thumb {
+    background: #ccc;
+    border-radius: 3px;
+  }
+
+  .H-O-cards .card {
+    flex: 0 0 auto;              /* don't shrink */
+    width: 180px;                /* fixed width for scrolling */
+    scroll-snap-align: start;    /* align when scrolling */
+  }
+
+
+  .H-O-cards {
+    grid-template-columns: repeat(2, 1fr);
+    grid-template-rows: auto;
+  }
+
+  /* quote section */
+  .quote-inner {
+    flex-direction: column;
+    padding: 20px;
+    text-align: center;
+  }
+
+  .quote-hero {
+    padding: 0;
+    max-width: 100%;
+  }
+
+  .inquiry-card {
+    max-width: 100%;
+    margin-top: 20px;
+  }
+
+  /* recommended products */
+  .products-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+  }
+
+  .thumb {
+    height: 160px;
+  }
+
+  /* services */
+  .services-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+  }
+
+  /* regions */
+  .regions-list {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  /* newsletter */
+  .newsletter-form {
+    flex-direction: column;
+  }
+
+  .btn-subscribe {
+    width: 100%;
+  }
+
+  /* footer */
+  .footer-top {
+    grid-template-columns: 1fr;
+    gap: 25px;
+    padding: 30px 15px;
+  }
+
+  .links-col {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+  }
+
+  .apps-col {
+    text-align: center;
+  }
+
+  .app-badges {
+    flex-direction: row;
+    justify-content: center;
+  }
+
+  .bottom-inner {
+    flex-direction: column;
+    gap: 10px;
+    text-align: center;
+  }
+}
+
+
+
